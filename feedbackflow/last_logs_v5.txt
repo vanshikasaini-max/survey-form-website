@@ -1,0 +1,86 @@
+﻿
+> feedbackflow@0.1.0 dev
+> next dev
+
+node.exe : ΓÜá Warning: 
+Next.js inferred your 
+workspace root, but it may 
+not be correct.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (ΓÜá W  
+  arning: Ne...not be cor   
+ rect.:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+ We detected multiple 
+lockfiles and selected the 
+directory of C:\Users\DELL\p
+ackage-lock.json as the 
+root directory.
+ To silence this warning, 
+set `turbopack.root` in 
+your Next.js config, or 
+consider removing one of 
+the lockfiles if it's not 
+needed.
+   See https://nextjs.org/do
+cs/app/api-reference/config/
+next-config-js/turbopack#roo
+t-directory for more 
+information.
+ Detected additional 
+lockfiles: 
+   * C:\Users\DELL\OneDrive\
+Desktop\survey form\feedback
+flow\package-lock.json
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.14.26.220:3000
+- Environments: .env
+
+Γ£ô Starting...
+Γ£ô Ready in 1147ms
+ GET /forms/1 404 in 684ms (compile: 505ms, render: 179ms)
+ GET /forms/1 404 in 41ms (compile: 5ms, render: 37ms)
+Γ¿» Error [PrismaClientConst
+ructorValidationError]: 
+Using engine type "client" 
+requires either "adapter" 
+or "accelerateUrl" to be 
+provided to PrismaClient 
+constructor.
+Read more at https://pris.ly
+/d/client-constructor
+    at module evaluation 
+(src\lib\prisma.ts:9:3)
+    at module evaluation (sr
+c\app\api\forms\route.ts:1:1
+)
+    at Object.<anonymous> (C
+:\Users\DELL\OneDrive\Deskto
+p\survey form\feedbackflow\.
+next\dev\server\app\api\form
+s\route.js:5:3)
+   7 | export const prisma =
+   8 |   
+globalForPrisma.prisma ??
+>  9 |   new PrismaClient({
+     |   ^
+  10 |     log: ['query', 
+'error', 'warn'],
+  11 |   })
+  12 | {
+  page: '/api/forms'
+}
+ POST /api/forms 500 in 494ms (compile: 334ms, render: 160ms)

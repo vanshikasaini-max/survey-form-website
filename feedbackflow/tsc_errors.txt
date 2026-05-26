@@ -1,0 +1,13 @@
+﻿src/app/api/analytics/[formId]/route.ts(40,52): error TS7006: Parameter 'q' implicitly has an 'any' type.
+src/app/api/analytics/[formId]/route.ts(47,44): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/api/export/[formId]/route.ts(27,76): error TS7006: Parameter 'q' implicitly has an 'any' type.
+src/app/api/export/[formId]/route.ts(28,38): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/app/api/export/[formId]/route.ts(29,43): error TS7006: Parameter 'q' implicitly has an 'any' type.
+src/app/api/export/[formId]/route.ts(30,37): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/api/forms/[id]/route.ts(26,38): error TS7006: Parameter 'q' implicitly has an 'any' type.
+src/components/charts/RatingDistributionChart.tsx(37,11): error TS2322: Type '(v: number) => [number, string]' is not assignable to type 'Formatter<ValueType, NameType> & ((value: ValueType, name: NameType, item: TooltipPayloadEntry, index: number, payload: TooltipPayload) => ReactNode | [...])'.
+  Type '(v: number) => [number, string]' is not assignable to type 'Formatter<ValueType, NameType>'.
+    Types of parameters 'v' and 'value' are incompatible.
+      Type 'ValueType | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+src/lib/prisma.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'PrismaClient'.

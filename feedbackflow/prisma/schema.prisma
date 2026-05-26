@@ -1,0 +1,53 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Form {
+  id          String     @id @default(uuid())
+  title       String
+  description String?
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+  questions   Question[]
+  responses   Response[]
+}
+
+model Question {
+  id       String   @id @default(uuid())
+  formId   String
+  type     String   // text | textarea | rating | multiplechoice
+  label    String
+  options  String?  // JSON string for multiplechoice options
+  required Boolean  @default(false)
+  order    Int      @default(0)
+
+  form    Form     @relation(fields: [formId], references: [id], onDelete: Cascade)
+  answers Answer[]
+}
+
+model Response {
+  id        String   @id @default(uuid())
+  formId    String
+  createdAt DateTime @default(now())
+  answers   Answer[]
+
+  form Form @relation(fields: [formId], references: [id], onDelete: Cascade)
+}
+
+model Answer {
+  id         String @id @default(uuid())
+  questionId String
+  responseId String
+  value      String
+
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  response Response @relation(fields: [responseId], references: [id], onDelete: Cascade)
+}
